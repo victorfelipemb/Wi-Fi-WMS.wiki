@@ -16,7 +16,7 @@
 | IP SW | Descripción | Modelo |
 |:------|:------------|:-------|
 |.20.121|SW 1|SG300-10PP 10-Port Gigabit PoE+ Managed Switch Cisco|
-|.20.121|SW 1|SG300-10PP 10-Port Gigabit PoE+ Managed Switch Cisco|
+|.20.121|SW 2|SG300-10PP 10-Port Gigabit PoE+ Managed Switch Cisco|
 |.20.125|Controller AP`s|Ruckus Zone Director 1200|
 
 #### AP`s

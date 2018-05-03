@@ -1,0 +1,29 @@
+# LAN Wireless WMS PCZ
+***  
+### Red
+> **172.16.20.0/25** - *VLAN 20*
+
+
+##### Mask  
+> _255.255.255.128_
+
+##### Gateway
+> ___172.16.20.126___
+
+#### Switch`s
+> #### 172.16.20.___121___  ➜  172.16.20.___125___
+
+| IP SW | Descripción | Modelo |
+|:------|:------------|:-------|
+|.20.121|SW 1|SG300-10PP 10-Port Gigabit PoE+ Managed Switch Cisco|
+|.20.121|SW 1|SG300-10PP 10-Port Gigabit PoE+ Managed Switch Cisco|
+|.20.125|Controller AP`s|Ruckus Zone Director 1200|
+
+#### AP`s
+> #### 172.16.20.___111___  ➜  172.16.20.___120___
+
+|: IP SW :|MAC Address|  Modelo |
+|:------|:----------|:-------|
+|.20.111|d4:c1:9e:3a:26:e0|T300 AP Ruckus (01)|
+|.20.112|d4:c1:9e:39:ee:e0|T300 AP Ruckus (01)|
+
